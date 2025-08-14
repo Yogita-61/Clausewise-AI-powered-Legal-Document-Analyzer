@@ -1,0 +1,107 @@
+SERVICE AGREEMENT
+
+This Service Agreement (the "Agreement") is entered into as of January 15, 2024, by and between:
+
+TECHNOLOGY SOLUTIONS INC., a Delaware corporation with its principal place of business at 123 Innovation Drive, San Francisco, CA 94105 ("Provider")
+
+and
+
+GLOBAL ENTERPRISES LLC, a New York limited liability company with its principal place of business at 456 Business Avenue, New York, NY 10001 ("Client")
+
+WHEREAS, Provider provides technology consulting and software development services;
+
+WHEREAS, Client desires to engage Provider to provide certain services as described herein;
+
+NOW, THEREFORE, in consideration of the mutual promises and covenants contained herein, the parties agree as follows:
+
+1. SERVICES
+
+1.1 Provider shall provide the following services to Client:
+   - Software development and customization
+   - Technical consulting and support
+   - System integration services
+   - Training and documentation
+
+1.2 Provider shall use commercially reasonable efforts to perform the services in a professional and workmanlike manner.
+
+2. TERM AND TERMINATION
+
+2.1 This Agreement shall commence on January 15, 2024, and shall continue for a period of twelve (12) months unless earlier terminated as provided herein.
+
+2.2 Either party may terminate this Agreement for cause upon thirty (30) days written notice if the other party materially breaches this Agreement and fails to cure such breach within the notice period.
+
+2.3 Upon termination, Provider shall deliver to Client all work product completed as of the termination date.
+
+3. PAYMENT TERMS
+
+3.1 Client shall pay Provider a monthly fee of $25,000 for services rendered under this Agreement.
+
+3.2 Payment shall be due within thirty (30) days of receipt of Provider's invoice.
+
+3.3 Late payments shall bear interest at the rate of 1.5% per month.
+
+4. CONFIDENTIALITY
+
+4.1 Each party acknowledges that it may have access to confidential information of the other party.
+
+4.2 Each party agrees to maintain the confidentiality of such information and not to disclose it to any third party without the prior written consent of the disclosing party.
+
+4.3 This confidentiality obligation shall survive termination of this Agreement for a period of five (5) years.
+
+5. INTELLECTUAL PROPERTY
+
+5.1 Provider retains ownership of all pre-existing intellectual property and any general-purpose tools or methodologies developed during the course of providing services.
+
+5.2 Client shall own all work product specifically created for Client under this Agreement.
+
+6. LIABILITY AND INDEMNIFICATION
+
+6.1 Provider's total liability under this Agreement shall not exceed the total amount paid by Client to Provider in the twelve (12) months preceding the claim.
+
+6.2 Provider shall indemnify and hold harmless Client from any claims arising from Provider's gross negligence or willful misconduct.
+
+6.3 Client shall indemnify and hold harmless Provider from any claims arising from Client's use of the services or work product.
+
+7. FORCE MAJEURE
+
+7.1 Neither party shall be liable for any delay or failure to perform due to circumstances beyond its reasonable control, including but not limited to acts of God, war, terrorism, or government action.
+
+8. GOVERNING LAW AND DISPUTE RESOLUTION
+
+8.1 This Agreement shall be governed by and construed in accordance with the laws of the State of California.
+
+8.2 Any disputes arising under this Agreement shall be resolved through binding arbitration in San Francisco, California.
+
+9. NOTICES
+
+9.1 All notices under this Agreement shall be in writing and shall be delivered to the addresses set forth above or to such other address as either party may designate in writing.
+
+10. ENTIRE AGREEMENT
+
+10.1 This Agreement constitutes the entire agreement between the parties with respect to the subject matter hereof and supersedes all prior agreements and understandings.
+
+10.2 This Agreement may be amended only by a written instrument signed by both parties.
+
+11. SEVERABILITY
+
+11.1 If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.
+
+12. COUNTERPARTS
+
+12.1 This Agreement may be executed in counterparts, each of which shall be deemed an original.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first above written.
+
+TECHNOLOGY SOLUTIONS INC.
+
+By: _________________________
+Name: John Smith
+Title: Chief Executive Officer
+Date: January 15, 2024
+
+GLOBAL ENTERPRISES LLC
+
+By: _________________________
+Name: Jane Doe
+Title: Chief Operating Officer
+Date: January 15, 2024 

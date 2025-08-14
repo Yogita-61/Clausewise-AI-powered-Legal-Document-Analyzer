@@ -1,0 +1,21 @@
+# IBM Watson API Configuration
+# Get these from IBM Cloud Console
+IBM_API_KEY=your_ibm_api_key_here
+IBM_URL=https://api.us-south.text-to-speech.watson.cloud.ibm.com
+
+# Application Settings
+STORAGE_DIR=./uploads
+MAX_FILE_SIZE=10485760  # 10MB in bytes
+LOG_LEVEL=INFO
+
+# AI Model Settings
+ENABLE_NER=true
+ENABLE_RISK_ASSESSMENT=true
+ENABLE_TIMELINE=true
+
+# Display Settings
+MAX_CLAUSES_DISPLAY=20
+SHOW_ORIGINAL_TEXT=true
+
+# Export Settings
+DEFAULT_EXPORT_FORMAT=JSON 
